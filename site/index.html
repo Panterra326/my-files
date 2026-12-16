@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>МойКомп - компьютеры и комплектующие в Саранске</title>
+  <meta name="description" content="Готовые компьютеры и комплектующие с проверкой совместимости, сборкой и гарантией. Конфигуратор ПК онлайн.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/unbounded-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Компьютеры, которые <em>точно соберутся</em></h1>
+          <p class="hero-sub">Готовые ПК и комплектующие с проверкой совместимости, сборкой за сутки и гарантией 3 года.</p>
+          <div class="hero-cta">
+            <a class="btn btn-lime btn-lg" href="builder.html">Собрать свой ПК</a>
+            <a class="btn btn-line btn-lg" href="catalog.html?cat=pc">Готовые компьютеры</a>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <img src="assets/img/hero-desk.jpg" alt="Компьютер МойКомп Студия в корпусе Fractal Design North на рабочем столе" fetchpriority="high">
+          <a class="hero-tag" id="heroTag" href="product.html?p=moikomp-studiya"></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:28px">
+      <div class="wrap">
+        <div class="sec-head"><h2 class="h-sec">Каталог</h2><a class="link" href="catalog.html">Все товары</a></div>
+        <div class="cats" id="cats"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px">
+      <div class="wrap">
+        <div class="sec-head"><h2 class="h-sec">Готовые компьютеры</h2><a class="link" href="catalog.html?cat=pc">Сравнить все</a></div>
+        <div class="pc-list" id="pcs"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px">
+      <div class="wrap">
+        <div class="builder-band reveal">
+          <div class="bb-copy">
+            <h2>Соберите компьютер сами, а совместимость проверим мы</h2>
+            <p>Конфигуратор сверяет характеристики деталей и сразу показывает, что не подходит и почему.</p>
+            <ul class="bb-checks" id="bbChecks"></ul>
+            <div><a class="btn btn-lime btn-lg" href="builder.html">Открыть конфигуратор</a></div>
+          </div>
+          <div class="bb-demo" id="bbDemo" aria-label="Пример проверки сборки"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px">
+      <div class="wrap">
+        <div class="sec-head"><h2 class="h-sec">Популярные комплектующие</h2><a class="link" href="catalog.html?sale=1">Товары со скидкой</a></div>
+        <div class="grid" id="hits"></div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:8px">
+      <div class="wrap perks" id="perks"></div>
+    </section>
+  </main>
+
+  <script src="js/core.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
